@@ -1,49 +1,54 @@
-# Orzujon Ahrorov
+![Orzujon Ahrorov — Platform engineering, reliability, AI infrastructure](assets/profile-banner.svg)
 
-### Platform Engineer · SRE · Building AI Infrastructure
+<p align="center">
+  <a href="https://github.com/orzujon/sentinel-ai-platform">Explore Sentinel</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/orzujona/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:ahrorovor@gmail.com">Get in touch</a>
+</p>
 
-I work on **platform reliability, infrastructure automation and safe operations** for complex systems. My professional background is in financial-services platforms—Kubernetes/OpenShift, Cloud Foundry, CI/CD and incident response. Outside work, I'm building a GPU-backed AI incident investigation platform and a reproducible Kubernetes lab.
+## Hi, I’m Orzu.
 
-**Interested in:** AI Platform Engineer · Senior Platform Engineer · Site Reliability Engineer roles (UK and international).
+I’m a **platform engineer and Certified Kubernetes Administrator** with a background in financial-services infrastructure. My work spans Kubernetes, OpenShift, Cloud Foundry, operational automation and incident diagnosis.
 
-> **What I bring:** experience operating enterprise platforms, the ability to build and test automation, and a preference for evidence over assumptions. I care about what happens when deployments fail—not just when demos work.
+I like following a system all the way through: the machine, the cluster, the deployment, and what happens when someone actually uses it. My current focus is building the infrastructure that AI workloads need to run well.
 
-## Start here: engineering evidence
+## The flagship build → Sentinel
 
-| Project | The engineering problem | Inspect the work |
-| --- | --- | --- |
-| **[Sentinel AI Platform](https://github.com/orzujon/sentinel-ai-platform)** | How can an AI-assisted incident workflow retrieve relevant operational knowledge **without treating model output as verified fact**? Local GPU inference, a FastAPI service, retrieval, mechanical checks and synthetic evaluations. | [Architecture and decisions](https://github.com/orzujon/sentinel-ai-platform/blob/main/docs/portfolio-case-study.md) · [Evaluation failure analysis](https://github.com/orzujon/sentinel-ai-platform/blob/main/evaluations/2026-10-24-four-case-baseline.md) |
-| **[Sentinel infrastructure](https://github.com/orzujon/sentinel-ai-platform/tree/main/infrastructure)** | How do you provision and validate an isolated Kubernetes environment without touching protected VMs? PowerShell/Hyper-V, Ubuntu, Ansible, kubeadm, network checks and approval-gated reconciliation. | [Provisioning stages](https://github.com/orzujon/sentinel-ai-platform/blob/main/infrastructure/level1/README.md) · [Validation playbook](https://github.com/orzujon/sentinel-ai-platform/blob/main/infrastructure/ansible/playbooks/150-active-network.yml) |
-| **[KubeMedic](https://github.com/orzujon/kubemedic)** | How can a support engineer diagnose Kubernetes pod failures **without making changes**? A Python CLI that produces deterministic findings and next investigation steps. | [Diagnostic rules](https://github.com/orzujon/kubemedic/blob/main/src/kubemedic/checks/pods.py) · [Unit tests](https://github.com/orzujon/kubemedic/tree/main/tests) |
-| **[GKE / Terraform](https://github.com/orzujon/DevOps-GKE)** | How do you deploy workloads using infrastructure as code and workload identity rather than static cloud credentials? | [Implementation levels](https://github.com/orzujon/DevOps-GKE/tree/main/learning) · [GitHub Actions](https://github.com/orzujon/DevOps-GKE/tree/main/.github/workflows) |
-| **[OpsField](https://github.com/orzujon/platform-troubleshooting-hub)** | How can engineers systematically investigate Linux, networking and Kubernetes incidents? A static interactive workbench with decision trees, runbooks and scenario practice. | **[Try the live workbench](https://orzujon.github.io/platform-troubleshooting-hub/)** |
+**[Sentinel AI Platform](https://github.com/orzujon/sentinel-ai-platform)** brings four connected engineering projects into one lab:
 
-Also: [Branch Protection Checker](https://github.com/orzujon/repository-audit) — a Python proof of concept for GitHub governance auditing, with documented fix/reset limitations.
+**Provision VMs → Prepare Linux → Build Kubernetes → Run platform services**
 
-## Experience beyond public GitHub
+PowerShell provisions Hyper-V guests and verifies their identities. Ansible configures Ubuntu and bootstraps Kubernetes. Terraform manages observability, GPU tooling, vLLM model serving and Holmes investigation services across two independent clusters.
 
-Most enterprise platform code cannot be published, so here is the work behind the repositories:
+| Explore a layer | Follow the work |
+| --- | --- |
+| **Machines & trust** | [Hyper-V provisioning and SSH identity](https://github.com/orzujon/sentinel-ai-platform/tree/main/infrastructure/hyperv) |
+| **Linux & Kubernetes** | [Ansible preparation, bootstrap and network tests](https://github.com/orzujon/sentinel-ai-platform/tree/main/infrastructure/ansible) |
+| **Platform & AI** | [Terraform, Datadog, NVIDIA, vLLM and Holmes](https://github.com/orzujon/sentinel-ai-platform/tree/main/infrastructure/terraform) |
 
-- **Platform migrations and operations:** worked across OpenShift/Kubernetes and Cloud Foundry environments, including an OpenShift 3-to-4 migration programme and controlled workload/namespace retirement.
-- **Operational automation:** built Ruby-based automation integrating ticket-driven requests with Concourse tasks, including unit tests and code-quality checks. The implementation is employer-internal; the public repos demonstrate similar design principles without disclosing internal code.
-- **Production diagnosis:** investigated application and routing issues using logs, deployment state and monitoring rather than assuming a healthy pod or process means a healthy service.
-- **Engineering guidance:** act as a technical first point of contact for junior engineers, helping with objectives, safe operational practices and knowledge sharing.
+[See the two-cluster architecture →](https://github.com/orzujon/sentinel-ai-platform#the-architecture)
 
-**Core toolkit:** Kubernetes · OpenShift · Cloud Foundry · GKE · Linux · networking · Terraform · Ansible · Helm · Python · PowerShell · Ruby · Bash · GitHub Actions · Concourse · Jenkins · Prometheus/Thanos · Datadog
+## Tools for the person on call
 
-**Certification:** Certified Kubernetes Administrator (CKA).
+**[KubeMedic](https://github.com/orzujon/kubemedic)** · A Python CLI for read-only Kubernetes pod diagnostics. Inspect failures, collect evidence and identify the next investigation step.
 
-## A principle I try to engineer into every tool
+**[OpsField](https://github.com/orzujon/platform-troubleshooting-hub)** · An interactive troubleshooting workbench for Linux, networking and Kubernetes, with decision trees, runbooks and incident practice. [Open the workbench →](https://orzujon.github.io/platform-troubleshooting-hub/)
 
-```text
-Observe -> collect evidence -> check assumptions -> propose a change
-        -> require approval -> apply only to owned resources -> verify
-```
+## Experience behind the builds
 
-I favour reproducible test cases, explicit failure states, safe defaults and audit records. My labs are **independent experimental projects**, not production services or claims of enterprise-scale AI deployment. Their READMEs and case studies separate implemented behaviour, measured evidence and unfinished milestones.
+- **Platform operations:** OpenShift and Cloud Foundry environments, including an OpenShift 3-to-4 migration programme.
+- **Automation:** Ruby and Concourse workflows connecting operational requests to tested tasks.
+- **Incident diagnosis:** tracing application and routing failures through logs, deployment state and monitoring.
+- **Teamwork:** helping junior engineers investigate problems and build sound operational habits.
 
-## Get in touch
+## On the workbench next
 
-[LinkedIn](https://www.linkedin.com/in/orzujona/) · [Email](mailto:ahrorovor@gmail.com) · [Repositories](https://github.com/orzujon?tab=repositories)
+**Shared GPU workloads** — measuring how multiple workloads can use the same GPU effectively.
 
-**Open to discussing roles focused on secure, reliable platform infrastructure and the systems needed to operate AI workloads.**
+**aorzu.com** — a planned interactive tour of the AI infrastructure, its build process and engineering decisions.
+
+---
+
+**Let’s build dependable platforms.** Open to Platform Engineering, SRE and AI Infrastructure roles in the UK and internationally.
+
+[LinkedIn](https://www.linkedin.com/in/orzujona/) · [Email](mailto:ahrorovor@gmail.com) · [More projects](https://github.com/orzujon?tab=repositories)

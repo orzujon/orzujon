@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Orzujon Ahrorov — Platform engineer</title>
+  <desc id="desc">A midnight-blue architectural drawing connecting machines, Kubernetes clusters and AI workloads. Build the platform. Understand the system.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091426"/><stop offset="1" stop-color="#142b42"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#254258" stroke-width=".6"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+  <rect x="680" width="520" height="360" rx="18" fill="url(#grid)" opacity=".65"/>
+  <path d="M48 44H95" stroke="#5eead4" stroke-width="4"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="48" y="88" fill="#8ca6be" font-size="14" letter-spacing="3">PLATFORM ENGINEERING / SRE / AI</text>
+    <text x="46" y="153" fill="#f1f5f9" font-size="51" font-weight="700">Orzujon Ahrorov</text>
+    <text x="48" y="210" fill="#d2dfeb" font-size="25">Build the platform.</text>
+    <text x="48" y="245" fill="#d2dfeb" font-size="25">Understand the system.</text>
+    <text x="48" y="314" fill="#5eead4" font-size="14" letter-spacing="1.5">KUBERNETES  /  AUTOMATION  /  GPU INFRASTRUCTURE</text>
+    <g fill="none" stroke="#40647d" stroke-width="2">
+      <path d="M790 118V180H950V250H1080"/>
+      <path d="M790 250V180M950 108V180M1080 108V250"/>
+    </g>
+    <g fill="#10253a" stroke="#5eead4" stroke-width="1.5">
+      <rect x="734" y="70" width="112" height="70" rx="10"/>
+      <rect x="894" y="145" width="112" height="70" rx="10"/>
+      <rect x="1024" y="215" width="112" height="70" rx="10"/>
+    </g>
+    <g fill="#dceaf4" text-anchor="middle" font-size="13" letter-spacing="1">
+      <text x="790" y="111">MACHINES</text><text x="950" y="186">CLUSTERS</text><text x="1080" y="256">WORKLOADS</text>
+    </g>
+    <g fill="#5eead4"><circle cx="790" cy="250" r="5"/><circle cx="950" cy="108" r="5"/><circle cx="1080" cy="108" r="5"/></g>
+  </g>
+</svg>
