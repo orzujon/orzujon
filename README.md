@@ -28,12 +28,6 @@ PowerShell provisions Hyper-V guests and verifies their identities. Ansible conf
 
 [See the two-cluster architecture →](https://github.com/orzujon/sentinel-ai-platform#the-architecture)
 
-## Tools for the person on call
-
-**[KubeMedic](https://github.com/orzujon/kubemedic)** · A Python CLI for read-only Kubernetes pod diagnostics. Inspect failures, collect evidence and identify the next investigation step.
-
-**[OpsField](https://github.com/orzujon/platform-troubleshooting-hub)** · An interactive troubleshooting workbench for Linux, networking and Kubernetes, with decision trees, runbooks and incident practice. [Open the workbench →](https://orzujon.github.io/platform-troubleshooting-hub/)
-
 ## Experience behind the builds
 
 - **Platform operations:** OpenShift and Cloud Foundry environments, including an OpenShift 3-to-4 migration programme.
