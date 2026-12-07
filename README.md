@@ -12,7 +12,7 @@ I’m a **platform engineer and Certified Kubernetes Administrator** with a back
 
 I like following a system all the way through: the machine, the cluster, the deployment, and what happens when someone actually uses it. My current focus is building the infrastructure that AI workloads need to run well.
 
-## The flagship build → Sentinel
+## What I’m building: Sentinel AI Platform
 
 **[Sentinel AI Platform](https://github.com/orzujon/sentinel-ai-platform)** brings four connected engineering projects into one lab:
 
